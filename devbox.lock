@@ -1,11 +1,43 @@
 {
   "lockfile_version": "1",
   "packages": {
-    "act@latest": {
-      "last_modified": "2023-08-30T00:25:28Z",
-      "resolved": "github:NixOS/nixpkgs/a63a64b593dcf2fe05f7c5d666eb395950f36bc9#act",
+    "act@0.2.99": {
+      "last_modified": "2026-12-03T14:10:04Z",
+      "resolved": "github:NixOS/nixpkgs/9166c1c574e359658c018c4a8a852ded7e553a18#act",
       "source": "devbox-search",
-      "version": "0.2.49"
+      "version": "0.2.99",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/h7dq6lfvcrdgivxvfyy2ahganjfglskn-act-0.2.99",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/h7dq6lfvcrdgivxvfyy2ahganjfglskn-act-0.2.99"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/j0i65rc4icwj0ff31p86sv2vpxjmfqcg-act-0.2.99",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/j0i65rc4icwj0ff31p86sv2vpxjmfqcg-act-0.2.99"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/wxq4ndnrw8p596xcklgdg04brfjrnvf1-act-0.2.99",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/wxq4ndnrw8p596xcklgdg04brfjrnvf1-act-0.2.99"
+        }
+      }
     },
     "docker@latest": {
       "last_modified": "2023-08-30T00:25:28Z",
@@ -21,6 +53,7 @@
     },
     "nodejs@18.17.1": {
       "last_modified": "2023-08-30T00:25:28Z",
+      "plugin_version": "0.0.6",
       "resolved": "github:NixOS/nixpkgs/a63a64b593dcf2fe05f7c5d666eb395950f36bc9#nodejs_18",
       "source": "devbox-search",
       "version": "18.17.1"
